@@ -1,0 +1,4 @@
+Contact: https://github.com/vicentepedroben
+Preferred-Languages: pt, en
+Canonical: https://vicentepedro-oficial.github.io/.well-known/security.txt
+Expires: 2027-12-26T23:59:59.000Z
