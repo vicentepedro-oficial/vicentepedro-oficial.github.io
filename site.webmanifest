@@ -1,0 +1,17 @@
+{
+  "name": "Vicente Pedro — Site Oficial",
+  "short_name": "Vicente Pedro",
+  "description": "Site e portfólio oficial de Vicente N. António Pedro (Vicente Pedro) — Música, literatura, cinema, Sun Drive Pictures e percurso académico.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#070504",
+  "theme_color": "#e6b35a",
+  "lang": "pt",
+  "icons": [
+    {
+      "src": "assets/img/anherc-cover.jpg",
+      "sizes": "1200x1200",
+      "type": "image/jpeg"
+    }
+  ]
+}
